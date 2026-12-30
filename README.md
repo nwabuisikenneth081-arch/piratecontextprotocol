@@ -41,6 +41,7 @@
 - **Projects** — Keep notes and file copies together and choose which ones a chat can read.
 - **Computer use** — Share a window, browse accessible folders, run diagnostics or use built-in commands in one folder.
 - **FileShare** — Share files and folders once or keep local copies for future chats with Infinite Uploads.
+## Contents
 - [Quickstart](#quickstart)
 - [How PCP works](#how-pcp-works)
 - [PCP vs MCP](#pcp-vs-mcp)
